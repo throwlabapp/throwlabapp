@@ -812,3 +812,4 @@ img{display:block;max-width:100%;height:auto}a{color:inherit}.shell{width:min(11
 
 /* v12 */
 .hero h2.hero-title{margin:0;letter-spacing:-.045em}
+.compare-wrap{overflow-x:auto;margin:28px 0;border:1px solid var(--line);border-radius:14px;background:rgba(5,14,28,.55)}.compare-table{width:100%;min-width:600px;border-collapse:collapse;font-size:.95rem;line-height:1.5}.compare-table th,.compare-table td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.compare-table thead th{color:var(--cyan);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}.compare-table tbody th{color:#f0f6ff;font-weight:700;width:20%}.compare-table td{color:#c3cede}.compare-table tr:last-child>*{border-bottom:0}.guide-page h3{font-size:1.15rem;margin:26px 0 8px}.checked-note{margin-top:34px;color:#8fa3be;font-size:.92rem}

@@ -168,7 +168,7 @@ No. Throw videos are processed on your iPhone and are not uploaded for analysis.
 
 How much does ThrowLab cost? 
 
-Start with 5 completed video analyses and 5 saved distance measurements, counted separately. ThrowLab Pro unlocks unlimited access to both for $4.99/month or $39.99/year. 
+Start with 5 completed video analyses and 5 saved distance measurements, counted separately. ThrowLab Pro unlocks unlimited access to both for $4.99/month or $29.99/year. 
 
 Practice guides 
 
