@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="470" viewBox="0 0 360 470">
+<rect x="0.5" y="0.5" width="359" height="469" rx="18" fill="#0b1525" stroke="#29415e"/>
+<rect x="16" y="16" width="328" height="438" rx="16" fill="#0e1a2c" stroke="#21d4ed" stroke-opacity=".75"/>
+<text x="34" y="52" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#f0f6ff">Weekend distance challenge</text>
+<circle cx="38" cy="71" r="4" fill="#21d4ed"/><text x="48" y="75" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#21d4ed">Live</text>
+<text x="78" y="75" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#8599b3">· 3 days left</text>
+<text x="326" y="75" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#21d4ed" text-anchor="end">Share</text>
+<text x="34" y="110" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#8599b3">1</text>
+<text x="56" y="110" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f0f6ff">Anna</text>
+<text x="91.4" y="110" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#8599b3">· Valkyrie · Star</text>
+<text x="326" y="110" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#f0f6ff" text-anchor="end">412 ft</text>
+<path d="M34 132 H326" stroke="#214063" stroke-width="1"/>
+<text x="34" y="154" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#21d4ed">2</text>
+<text x="56" y="154" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#21d4ed">Josh</text>
+<text x="91.3" y="154" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#8599b3">· Thunderbird · Star</text>
+<text x="326" y="154" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#21d4ed" text-anchor="end">398 ft</text>
+<path d="M34 176 H326" stroke="#214063" stroke-width="1"/>
+<text x="34" y="198" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#8599b3">3</text>
+<text x="56" y="198" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f0f6ff">Kayla</text>
+<text x="93.5" y="198" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#8599b3">· Destroyer · Champion</text>
+<text x="326" y="198" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#f0f6ff" text-anchor="end">377 ft</text>
+<path d="M34 220 H326" stroke="#214063" stroke-width="1"/>
+<text x="34" y="242" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#8599b3">4</text>
+<text x="56" y="242" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f0f6ff">Devin</text>
+<text x="94.2" y="242" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#8599b3">· Wraith · Star</text>
+<text x="326" y="242" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#f0f6ff" text-anchor="end">351 ft</text>
+<path d="M34 264 H326" stroke="#214063" stroke-width="1"/>
+<text x="34" y="286" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#8599b3">5</text>
+<text x="56" y="286" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f0f6ff">Sam</text>
+<text x="87.7" y="286" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#8599b3">· Firebird · Champion</text>
+<text x="326" y="286" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="#f0f6ff" text-anchor="end">333 ft</text>
+<path d="M34 308 H326" stroke="#214063" stroke-width="1"/>
+<text x="34" y="330" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#8599b3">–</text>
+<text x="56" y="330" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#f0f6ff">Riley</text>
+<text x="326" y="330" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" fill="#8599b3" text-anchor="end">No throw yet</text>
+<rect x="34" y="378" width="140" height="44" rx="10" fill="#3b82f6"/><text x="104" y="405" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Measure distance</text>
+<rect x="186" y="378" width="140" height="44" rx="10" fill="#173563" stroke="#29415e"/><text x="256" y="405" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#f0f6ff" text-anchor="middle">Invite</text>
+</svg>
