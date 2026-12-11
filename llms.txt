@@ -1,0 +1,24 @@
+# ThrowLab
+
+> ThrowLab is a disc golf analyzer app for iPhone. It measures throw speed, disc tilt, and launch angle from slow-motion video, and measures throw distance to within one foot in field tests, with no sensor or extra hardware. It works with every disc in the bag. New users get 5 free analyses.
+
+## Pages
+
+- [Home](https://throwlabapp.com/): What ThrowLab measures and how to get the app
+- [Guides](https://throwlabapp.com/guides/): Practical guides for disc golfers
+- [How to record a throw](https://throwlabapp.com/guides/record-disc-golf-throw/)
+- [Understanding throw results](https://throwlabapp.com/guides/understand-throw-results/)
+- [Disc golf throw speed](https://throwlabapp.com/guides/disc-golf-throw-speed/)
+- [Tracking disc golf practice](https://throwlabapp.com/guides/track-disc-golf-practice/)
+- [Throw challenges](https://throwlabapp.com/guides/disc-golf-throw-challenges/)
+- [Compare ThrowLab](https://throwlabapp.com/compare/): ThrowLab next to TechDisc, GameProofer, UDisc, and RipReader
+- [About](https://throwlabapp.com/about/)
+- [Support](https://throwlabapp.com/support/): josh@throwlabapp.com
+- [Privacy policy](https://throwlabapp.com/privacy/)
+- [Terms](https://throwlabapp.com/terms/)
+
+## Facts
+
+- Platform: iPhone, iOS 17 or later
+- App Store listing: ThrowLab: Disc Golf Analyzer
+- Metrics: speed, disc tilt, launch angle, and throw distance
